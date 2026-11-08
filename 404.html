@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>은혜와진리교회</title>
+    <script>
+      (function () {
+        var path = window.location.pathname || "/";
+        var search = window.location.search || "";
+        var route = path.replace(/^\/(grace|gntc|church)(\/|$)/i, "/");
+        if (!route.startsWith("/")) route = "/" + route;
+        var base = path.match(/^\/(grace|gntc|church)(\/|$)/i);
+        var gatewayRoot = base ? "/" + base[1] + "/" : "/grace/";
+        var target = gatewayRoot + "?route=" + encodeURIComponent(route + search);
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
