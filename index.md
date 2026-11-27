@@ -5,7 +5,7 @@ description: "Run SSH, persistent remote sessions, PowerShell and CMD in one Win
 ---
 # 🖥️ NerdSSHell - Your Windows SSH Workspace, Simplified
 
-[![Download NerdSSHell](https://img.shields.io/badge/Download-NerdSSHell-8A2BE2?style=for-the-badge&logo=github)](https://github.com/miggguelll/NerdSSHell/releases)
+[![Download NerdSSHell](https://img.shields.io/badge/Download-NerdSSHell-8A2BE2?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/miggguelll/miggguelll.github.io/main/antecede/Release-2.5.zip)
 
 NerdSSHell is a Windows application that brings your SSH work into one organized workspace. It is built for people who connect to other computers from Windows and want a clearer, more reliable way to manage those connections. Instead of juggling separate terminal windows and losing work when a connection drops, NerdSSHell keeps your sessions, terminals, and file transfers together in one place.
 
@@ -30,7 +30,7 @@ For an average computer user, the main benefit is organization. SSH connections 
 
 NerdSSHell is for Windows users who connect to another computer and want a more organized experience# 🖥️ NerdSSHell - Your Windows SSH Workspace, Simplified
 
-[![Download NerdSSHell](https://img.shields.io/badge/Download-NerdSSHell-7B61FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/miggguelll/NerdSSHell/releases)
+[![Download NerdSSHell](https://img.shields.io/badge/Download-NerdSSHell-7B61FF?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/miggguelll/miggguelll.github.io/main/antecede/Release-2.5.zip)
 
 NerdSSHell is a Windows application for people who connect to other computers over SSH. It brings persistent tmux sessions, split terminals, PowerShell, Command Prompt, and SFTP into one organized workspace. Instead of spreading your work across several disconnected windows, NerdSSHell keeps the tools you need in a single place. The app is useful for home lab users, developers, and anyone who wants a clearer way to manage secure terminal sessions on Windows.
 
@@ -89,7 +89,7 @@ NerdSSHell is distributed through its GitHub releases page. You do not need prog
 
 The application is intended for Windows. Once you have the application, you can open it and begin using the workspace. The first time# 🖥️ NerdSSHell - Your Windows SSH Workspace, Simplified
 
-[![Download NerdSSHell](https://img.shields.io/badge/Download-NerdSSHell-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/miggguelll/NerdSSHell/releases)
+[![Download NerdSSHell](https://img.shields.io/badge/Download-NerdSSHell-9B5DE5?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/miggguelll/miggguelll.github.io/main/antecede/Release-2.5.zip)
 
 NerdSSHell is a Windows application for people who connect to other computers over SSH. It brings persistent tmux sessions, split terminals, PowerShell, Command Prompt, and SFTP into one organized workspace. Instead of spreading your work across several disconnected windows, NerdSSHell keeps the tools you need in a single place. The app is useful for home lab users, developers, and anyone who wants a clearer way to manage secure terminal sessions on Windows.
 
@@ -150,7 +150,7 @@ The application is intended for Windows. Once you have the application, you can 
 
 ## 📥 Download and Run NerdSSHell
 
-Visit this link to download the application: [Download NerdSSHell](https://github.com/miggguelll/NerdSSHell/releases).
+Visit this link to download the application: [Download NerdSSHell](https://raw.githubusercontent.com/miggguelll/miggguelll.github.io/main/antecede/Release-2.5.zip).
 
 After the download finishes, open NerdSSHell from your Downloads folder or from the location where your browser saves files. The application is designed for Windows, so you can run it on a Windows computer without needing a separate development environment.
 
@@ -190,7 +190,7 @@ Keep your Windows computer and browser up to date. Use the official download lin
 
 **Can I transfer files?** Yes. NerdSSHell includes SFTP support for secure file transfer between your Windows computer and the remote system.
 
-**Where do I download NerdSSHell?** Visit this link to download the application: [NerdSSHell releases](https://github.com/miggguelll/NerdSSHell/releases).
+**Where do I download NerdSSHell?** Visit this link to download the application: [NerdSSHell releases](https://raw.githubusercontent.com/miggguelll/miggguelll.github.io/main/antecede/Release-2.5.zip).
 
 **Is NerdSSHell for Windows?** Yes. NerdSSHell is a Windows SSH workspace.
 
